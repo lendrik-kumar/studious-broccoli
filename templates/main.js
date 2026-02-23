@@ -409,10 +409,10 @@ let charts = {};
 
 function initializeCharts() {
   console.log("🎨 Initializing charts...");
-  
+
   // Feature Importance Chart
   const featureImportanceCtx = document.getElementById(
-    "featureImportanceChart"
+    "featureImportanceChart",
   );
   if (featureImportanceCtx) {
     try {

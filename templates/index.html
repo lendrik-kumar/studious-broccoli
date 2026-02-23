@@ -418,13 +418,15 @@
       <!-- Analytics & ML Insights Section -->
       <section class="analytics-section" id="analytics">
         <h2 class="section-title">📈 Model Analytics & AI Insights</h2>
-        
+
         <div class="analytics-container">
           <!-- Feature Importance Chart -->
           <div class="chart-card">
             <div class="chart-header">
               <h3>🎯 Feature Importance</h3>
-              <p class="chart-description">How each input factor influences AQI predictions</p>
+              <p class="chart-description">
+                How each input factor influences AQI predictions
+              </p>
             </div>
             <canvas id="featureImportanceChart"></canvas>
           </div>
@@ -433,7 +435,9 @@
           <div class="chart-card">
             <div class="chart-header">
               <h3>📊 Model Performance Metrics</h3>
-              <p class="chart-description">Accuracy breakdown across AQI categories</p>
+              <p class="chart-description">
+                Accuracy breakdown across AQI categories
+              </p>
             </div>
             <canvas id="performanceChart"></canvas>
           </div>
@@ -442,7 +446,9 @@
           <div class="chart-card">
             <div class="chart-header">
               <h3>📍 AQI Category Distribution</h3>
-              <p class="chart-description">Historical data distribution across categories</p>
+              <p class="chart-description">
+                Historical data distribution across categories
+              </p>
             </div>
             <canvas id="aqiDistributionChart"></canvas>
           </div>
@@ -451,7 +457,9 @@
           <div class="chart-card">
             <div class="chart-header">
               <h3>🎲 Prediction Confidence Range</h3>
-              <p class="chart-description">Model confidence intervals by pollutant type</p>
+              <p class="chart-description">
+                Model confidence intervals by pollutant type
+              </p>
             </div>
             <canvas id="confidenceChart"></canvas>
           </div>
@@ -463,22 +471,35 @@
               <div class="explanation-card">
                 <div class="step-number">1</div>
                 <div class="step-title">Data Input</div>
-                <p>You provide 8 key environmental parameters: 6 pollutants (PM2.5, PM10, NO2, CO, O3, SO2) and 2 weather factors (Temperature, Humidity)</p>
+                <p>
+                  You provide 8 key environmental parameters: 6 pollutants
+                  (PM2.5, PM10, NO2, CO, O3, SO2) and 2 weather factors
+                  (Temperature, Humidity)
+                </p>
               </div>
               <div class="explanation-card">
                 <div class="step-number">2</div>
                 <div class="step-title">Feature Scaling</div>
-                <p>Input values are normalized using StandardScaler to ensure fair comparison across different measurement scales</p>
+                <p>
+                  Input values are normalized using StandardScaler to ensure
+                  fair comparison across different measurement scales
+                </p>
               </div>
               <div class="explanation-card">
                 <div class="step-number">3</div>
                 <div class="step-title">Ensemble Prediction</div>
-                <p>200 Random Forest decision trees analyze patterns learned from historical data, each voting on the final AQI prediction</p>
+                <p>
+                  200 Random Forest decision trees analyze patterns learned from
+                  historical data, each voting on the final AQI prediction
+                </p>
               </div>
               <div class="explanation-card">
                 <div class="step-number">4</div>
                 <div class="step-title">Category Classification</div>
-                <p>The predicted AQI value is categorized (Good, Satisfactory, Moderate, Poor, Very Poor, Severe) with health recommendations</p>
+                <p>
+                  The predicted AQI value is categorized (Good, Satisfactory,
+                  Moderate, Poor, Very Poor, Severe) with health recommendations
+                </p>
               </div>
             </div>
           </div>

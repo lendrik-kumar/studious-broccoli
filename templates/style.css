@@ -1363,7 +1363,11 @@ body {
 
 .analytics-section {
   padding: 80px 20px;
-  background: linear-gradient(180deg, rgba(15, 15, 46, 0.8) 0%, rgba(8, 8, 23, 0.6) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(15, 15, 46, 0.8) 0%,
+    rgba(8, 8, 23, 0.6) 100%
+  );
   border-top: 2px solid rgba(102, 126, 234, 0.3);
   width: 100%;
 }
@@ -1516,7 +1520,11 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 15px;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(240, 147, 251, 0.1) 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1) 0%,
+    rgba(240, 147, 251, 0.1) 100%
+  );
   border: 1px solid rgba(102, 126, 234, 0.2);
   border-radius: 16px;
   padding: 25px;

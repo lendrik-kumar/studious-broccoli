@@ -1,0 +1,44 @@
+version: "3.8"
+
+services:
+  # Flask API Backend
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aqi_api
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=production
+    networks:
+      - aqi_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # Nginx Web Server
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.nginx
+    container_name: aqi_web
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+    networks:
+      - aqi_network
+    healthcheck:
+      test:
+        ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+networks:
+  aqi_network:
+    driver: bridge

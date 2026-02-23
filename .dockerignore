@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+.pytest_cache
+.git
+.gitignore
+README.md
+QUICKSTART.md
+*.log
+.DS_Store
+node_modules
+*.pyo
+venv
+.venv
